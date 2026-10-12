@@ -1,42 +1,70 @@
 # 👋 Hi, I’m Vishal Balaji
 
-I am an **ETL Developer at Tata Consultancy Services (TCS)** with a strong interest in **Data Science and Machine Learning**. I hold a **B.E. in Electronics and Communication Engineering with a specialization in Data Sciences** from SRM Institute of Science and Technology.
+I am a Master's student in **AI Engineering of Autonomous Systems at Technische Hochschule Ingolstadt (THI), Germany**. I hold a B.E. in Electronics and Communication Engineering with a specialization in Data Science from SRM Institute of Science and Technology.
 
-My experience spans **data engineering workflows, Python-based automation, SQL-driven data processing**, and applied **machine learning projects**. I am currently preparing for **Master’s studies in Data Science in Germany**, with a focus on building scalable, data-driven systems.
+My professional experience includes data engineering workflows, Python-based automation, SQL-driven data processing, and applied machine learning. I currently work as an **ETL Developer at Tata Consultancy Services (TCS)**, working with SQL, PySpark, and Azure Synapse.
 
 ---
 
-## 🔍 Areas of Focus
-- Data Engineering and ETL pipelines  
-- Data Science and Machine Learning  
-- Python-based analytics and automation  
-- Statistical analysis and model evaluation  
+## 🔎 Areas of Focus
+
+- Data Engineering and ETL pipelines
+- Data Science and Machine Learning
+- Python-based analytics and automation
+- Statistical analysis and model evaluation
 
 ---
 
 ## 💻 Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![SQL](https://img.shields.io/badge/sql-003B57?style=for-the-badge&logo=database&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
 ## 📌 Selected Projects
-- **Sign Language Detection System** – Machine Learning and Computer Vision project focused on gesture recognition and classification  
-- Python-based data analysis and ML mini-projects exploring real-world datasets and model performance  
+
+- **Sign Language Detection System** – Machine Learning and Computer Vision project focused on gesture recognition and classification
+- **LLM-based Code Review Assistant** – LLM-powered system for real-time code analysis and feedback
 
 ---
 
-## 🌐 Connect with me
-[LinkedIn](https://www.linkedin.com/in/vishalb7)
+## 🎓 Education
+
+**M.Eng. AI Engineering of Autonomous Systems**  
+Technische Hochschule Ingolstadt, Germany  
+`2026 – Present`
+
+**B.E./B.Tech. Electronics and Communication Engineering – Data Science Specialization**  
+SRM Institute of Science and Technology  
+`2020 – 2024` | CGPA: **8.48/10**
 
 ---
 
-## ✍️ Random Dev Quote
+## 💼 Professional Experience
+
+**ETL Developer — Tata Consultancy Services (TCS)**  
+`Jan 2025 – Present`
+
+**Python Developer Intern — TVS Automobile Solutions**  
+`Oct 2024 – Jan 2025`
+
+---
+## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/vishalb7)
+- 💻 [GitHub](https://github.com/7-Vishal-7)
+- 📧 [Email](mailto:07vishal.b0703@gmail.com)
+
+---
+## ✍️ Dev Quote of the day
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
