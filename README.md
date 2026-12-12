@@ -7,19 +7,28 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/vishalb7)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:07vishal.b0703@gmail.com)
 
-## About me
+## 👋 About me
 
 I'm a master's student in AI Engineering of Autonomous Systems at Technische Hochschule Ingolstadt (THI) and a former ETL Developer at Tata Consultancy Services (TCS). My professional experience includes enterprise data pipelines, SQL transformations, cloud data platforms and Python automation.
 
 I'm interested in working student roles in **Data Engineering, Data Analytics, AI/ML and Cloud Data Platforms** in Germany.
 
-## Technical skills
+## 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" />
+</p>
 
 | Area | Technologies |
 | --- | --- |
@@ -28,7 +37,7 @@ I'm interested in working student roles in **Data Engineering, Data Analytics, A
 | Analytics & ML | Pandas, NumPy, scikit-learn, TensorFlow, OpenCV |
 | Development | Python, Flask, Git, Azure DevOps, Jupyter |
 
-## Professional experience
+## 💼 Professional Experience
 
 **ETL Developer — Tata Consultancy Services**  
 *Jan 2025 – Sep 2026*
@@ -42,7 +51,7 @@ I'm interested in working student roles in **Data Engineering, Data Analytics, A
 
 - Worked on Python automation, Flask applications, spreadsheet processing and web scraping.
 
-## Selected projects
+## 📌 Selected Projects
 
 | Project | Focus |
 | --- | --- |
@@ -51,7 +60,7 @@ I'm interested in working student roles in **Data Engineering, Data Analytics, A
 | Sign Language Detection (academic project) | YOLOv5, computer vision and gesture recognition |
 | Loan Approval & Risk Assessment (academic project) | Logistic regression and feature engineering |
 
-## Education
+## 🎓 Education
 
 **M.Eng. AI Engineering of Autonomous Systems**  
 Technische Hochschule Ingolstadt, Germany · 2026 – Present
@@ -59,10 +68,23 @@ Technische Hochschule Ingolstadt, Germany · 2026 – Present
 **B.E. Electronics and Communication Engineering — Data Science Specialisation**  
 SRM Institute of Science and Technology · 2020 – 2024 · CGPA: 8.48/10
 
-## Languages
+## 🌐 Languages
 
 English (IELTS 7.5) · German (A1, currently learning) · Tamil (native)
 
 ---
 
 **Open to Werkstudent opportunities in Ingolstadt, Munich and remote roles within Germany.**
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/vishalb7)
+- 💻 [GitHub](https://github.com/7-Vishal-7)
+- 📧 [Email](mailto:07vishal.b0703@gmail.com)
+
+---
+
+## ✍️ Dev Quote of the day
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
