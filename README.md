@@ -55,7 +55,7 @@ I'm interested in working student roles in **Data Engineering, Data Analytics, A
 
 | Project | Focus |
 | --- | --- |
-| [Delivery Failure AI Hackathon](https://github.com/7-Vishal-7/delivery-failure-ai-hackathon) | Applied AI and delivery failure analysis |
+| [Delivery Failure AI Hackathon](https://github.com/7-Vishal-7/delivery-failure-ai-hackathon) | Work in progress — business requirements, sample data and system design |
 | [Stewie — Code Reviewer](https://github.com/7-Vishal-7/stewie-code-reviewer) | LLM-assisted code review |
 | Sign Language Detection (academic project) | YOLOv5, computer vision and gesture recognition |
 | Loan Approval & Risk Assessment (academic project) | Logistic regression and feature engineering |
