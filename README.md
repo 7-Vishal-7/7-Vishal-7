@@ -58,7 +58,7 @@ I'm interested in working student roles in **Data Engineering, Data Analytics, A
 | [Finance HQ and Ezio Connect](https://github.com/7-Vishal-7/finance-hq-ezio-connect) | Android-to-PostgreSQL payment ingestion with SQLite queueing, deduplication, Supabase access policies, and campaign recovery |
 | [Delivery Failure AI Hackathon](https://github.com/7-Vishal-7/delivery-failure-ai-hackathon) | Python, Streamlit and SQLite demo for delivery exceptions, reattempts, and an audit trail. The application is an AI-assisted implementation of the original project specifications and sample data. |
 | [Stewie — Code Reviewer](https://github.com/7-Vishal-7/stewie-code-reviewer-portfolio) | Python clipboard review with explicit consent, Groq integration, and local text-to-speech over a bounded socket protocol |
-| [J.A.R.V.I.S.](https://github.com/7-Vishal-7/Jarvis.ai) | Windows workspace automation with Flask, a double-clap trigger, and a shared launch guard |
+| [J.A.R.V.I.S.](https://github.com/7-Vishal-7/jarvis-ai-portfolio) | Windows workspace automation with Flask, a double-clap trigger, and a shared launch guard |
 
 Academic projects include Sign Language Detection and Loan Approval & Risk Assessment. Their original source repositories are pending publication.
 
